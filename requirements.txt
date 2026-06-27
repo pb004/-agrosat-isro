@@ -1,0 +1,6 @@
+streamlit
+earthengine-api
+google-auth
+google-auth-oauthlib
+numpy
+matplotlib
